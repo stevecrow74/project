@@ -54,16 +54,16 @@
 #define BASS_I2S_LRC     2
 #define BASS_I2S_DIN    18
 // ---------------- WIFI ----------------
-const char* WIFI_SSID     = "eir23925273";
-const char* WIFI_PASSWORD = "S2NbdXJUGb";
+const char* WIFI_SSID     = "--------";
+const char* WIFI_PASSWORD = "--------";
 
 
 // ---------------- NAVIDROME ----------------
-const char* NAVIDROME_HOST = "192.168.1.6";
+const char* NAVIDROME_HOST = "-----------";
 const uint16_t NAVIDROME_PORT = 4533;
 
 const char* NAVIDROME_USER = "ESP32";
-const char* NAVIDROME_PASSWORD = "YuiHjkBn9!";
+const char* NAVIDROME_PASSWORD = "---------";
 
 const char* API_VERSION = "1.16.1";
 const char* CLIENT_NAME = "ESP32-S3-Music";
